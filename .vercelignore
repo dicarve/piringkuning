@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+instance/
+tests/
+screenshots/
+PRD.md
+.env
+.DS_Store
